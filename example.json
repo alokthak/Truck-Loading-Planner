@@ -1,0 +1,10 @@
+[
+  {"arrival": 0, "destination": 5},
+  {"arrival": 1, "destination": 1},
+  {"arrival": 1, "destination": 5},
+  {"arrival": 2, "destination": 2},
+  {"arrival": 5, "destination": 1},
+  {"arrival": 5, "destination": 1},
+  {"arrival": 6, "destination": 4},
+  {"arrival": 8, "destination": 4}
+]

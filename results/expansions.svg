@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 415" role="img">
+<title>Median nodes expanded by exact planners</title>
+<rect width="760" height="415" fill="#fff"/>
+<g font-family="sans-serif" font-size="14" fill="#243348">
+<text x="380" y="28" text-anchor="middle" font-size="18">Median nodes expanded by exact planners</text>
+<path d="M190.0,56 V326" stroke="#d9e1e8"/>
+<text x="190.0" y="350" text-anchor="middle">1</text>
+<path d="M269.1666666666667,56 V326" stroke="#d9e1e8"/>
+<text x="269.1666666666667" y="350" text-anchor="middle">10</text>
+<path d="M348.33333333333337,56 V326" stroke="#d9e1e8"/>
+<text x="348.33333333333337" y="350" text-anchor="middle">100</text>
+<path d="M427.5,56 V326" stroke="#d9e1e8"/>
+<text x="427.5" y="350" text-anchor="middle">1,000</text>
+<path d="M506.6666666666667,56 V326" stroke="#d9e1e8"/>
+<text x="506.6666666666667" y="350" text-anchor="middle">10,000</text>
+<path d="M585.8333333333333,56 V326" stroke="#d9e1e8"/>
+<text x="585.8333333333333" y="350" text-anchor="middle">100,000</text>
+<path d="M665.0,56 V326" stroke="#d9e1e8"/>
+<text x="665.0" y="350" text-anchor="middle">1,000,000</text>
+<text x="175" y="80" text-anchor="end">small staggered</text>
+<path d="M190,66 H438.286046804903" stroke="#ac5521" stroke-width="6"/>
+<circle cx="438.286046804903" cy="66" r="3.5" fill="#ac5521"><title>1368.5</title></circle>
+<path d="M190,76 H294.6756941664353" stroke="#5b537f" stroke-width="6"/>
+<circle cx="294.6756941664353" cy="76" r="3.5" fill="#5b537f"><title>21</title></circle>
+<path d="M190,86 H284.23459277181473" stroke="#2467a4" stroke-width="6"/>
+<circle cx="284.23459277181473" cy="86" r="3.5" fill="#2467a4"><title>15.5</title></circle>
+<text x="175" y="118" text-anchor="end">medium staggered</text>
+<path d="M190,104 H554.1798629114662" stroke="#ac5521" stroke-width="6"/>
+<circle cx="554.1798629114662" cy="104" r="3.5" fill="#ac5521"><title>39826</title></circle>
+<path d="M190,114 H364.6001070753206" stroke="#5b537f" stroke-width="6"/>
+<circle cx="364.6001070753206" cy="114" r="3.5" fill="#5b537f"><title>160.5</title></circle>
+<path d="M190,124 H346.7502669170466" stroke="#2467a4" stroke-width="6"/>
+<circle cx="346.7502669170466" cy="124" r="3.5" fill="#2467a4"><title>95.5</title></circle>
+<text x="175" y="156" text-anchor="end">large burst</text>
+<path d="M190,142 H593.4918957820817" stroke="#ac5521" stroke-width="6"/>
+<circle cx="593.4918957820817" cy="142" r="3.5" fill="#ac5521"><title>124951</title></circle>
+<path d="M190,152 H409.2131231163821" stroke="#5b537f" stroke-width="6"/>
+<circle cx="409.2131231163821" cy="152" r="3.5" fill="#5b537f"><title>587.5</title></circle>
+<path d="M190,162 H364.8136583611472" stroke="#2467a4" stroke-width="6"/>
+<circle cx="364.8136583611472" cy="162" r="3.5" fill="#2467a4"><title>161.5</title></circle>
+<text x="175" y="194" text-anchor="end">large spread</text>
+<path d="M190,180 H497.1563505455947" stroke="#ac5521" stroke-width="6"/>
+<circle cx="497.1563505455947" cy="180" r="3.5" fill="#ac5521"><title>7583.5</title></circle>
+<path d="M190,190 H305.7731748336674" stroke="#5b537f" stroke-width="6"/>
+<circle cx="305.7731748336674" cy="190" r="3.5" fill="#5b537f"><title>29</title></circle>
+<path d="M190,200 H301.35109761768814" stroke="#2467a4" stroke-width="6"/>
+<circle cx="301.35109761768814" cy="200" r="3.5" fill="#2467a4"><title>25.5</title></circle>
+<text x="175" y="232" text-anchor="end">FIFO rehandling</text>
+<path d="M190,218 H562.8678673978832" stroke="#ac5521" stroke-width="6"/>
+<circle cx="562.8678673978832" cy="218" r="3.5" fill="#ac5521"><title>51275.5</title></circle>
+<path d="M190,228 H378.78967964928063" stroke="#5b537f" stroke-width="6"/>
+<circle cx="378.78967964928063" cy="228" r="3.5" fill="#5b537f"><title>242.5</title></circle>
+<path d="M190,238 H365.0258914207624" stroke="#2467a4" stroke-width="6"/>
+<circle cx="365.0258914207624" cy="238" r="3.5" fill="#2467a4"><title>162.5</title></circle>
+<text x="175" y="270" text-anchor="end">low fleet weight</text>
+<path d="M190,256 H554.1798629114662" stroke="#ac5521" stroke-width="6"/>
+<circle cx="554.1798629114662" cy="256" r="3.5" fill="#ac5521"><title>39826</title></circle>
+<path d="M190,266 H364.6001070753206" stroke="#5b537f" stroke-width="6"/>
+<circle cx="364.6001070753206" cy="266" r="3.5" fill="#5b537f"><title>160.5</title></circle>
+<path d="M190,276 H348.33333333333337" stroke="#2467a4" stroke-width="6"/>
+<circle cx="348.33333333333337" cy="276" r="3.5" fill="#2467a4"><title>100</title></circle>
+<text x="175" y="308" text-anchor="end">high fleet weight</text>
+<path d="M190,294 H510.51855266991805" stroke="#ac5521" stroke-width="6"/>
+<circle cx="510.51855266991805" cy="294" r="3.5" fill="#ac5521"><title>11185.5</title></circle>
+<path d="M190,304 H341.5102633137109" stroke="#5b537f" stroke-width="6"/>
+<circle cx="341.5102633137109" cy="304" r="3.5" fill="#5b537f"><title>82</title></circle>
+<path d="M190,314 H317.2568560044946" stroke="#2467a4" stroke-width="6"/>
+<circle cx="317.2568560044946" cy="314" r="3.5" fill="#2467a4"><title>40.5</title></circle>
+<text x="415" y="372" text-anchor="middle">Nodes expanded (log scale)</text>
+<circle cx="245" cy="394" r="4" fill="#ac5521"/>
+<text x="255" y="399">ucs</text>
+<circle cx="368" cy="394" r="4" fill="#5b537f"/>
+<text x="378" y="399">astar-release</text>
+<circle cx="491" cy="394" r="4" fill="#2467a4"/>
+<text x="501" y="399">astar-slots</text>
+</g></svg>
