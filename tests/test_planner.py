@@ -1,7 +1,8 @@
 import unittest
+from functools import lru_cache
 
 from truck_planner.instances import generate
-from truck_planner.model import Package, Problem, initial_state, make_trip, successors
+from truck_planner.model import Package, Problem, State, initial_state, latency, make_trip, successors
 from truck_planner.search import graph_search, release_bound, slot_bound, solve
 
 
@@ -55,6 +56,29 @@ class PlannerTests(unittest.TestCase):
                         delivered.extend(trip.deliveries)
                     self.assertEqual(sorted(p for p, _ in delivered), list(range(5)))
                     self.assertEqual(sum(t - problem.packages[p].arrival for p, t in delivered), plan.total_latency)
+
+    def test_event_search_matches_unit_time_oracle(self):
+        packages = (Package(0, 3), Package(2, 2), Package(3, 1), Package(5, 3))
+        for rehandle_time in (0, 2):
+            problem = Problem(packages, 2, 0, rehandle_time=rehandle_time)
+
+            @lru_cache(None)
+            def oracle(state):
+                if not state.remaining:
+                    return 0
+                if state.time == 20:
+                    return float("inf")
+                time = state.time + 1
+                waiting = State(time, tuple(max(time, ready) for ready in state.ready), state.remaining)
+                return min(
+                    [oracle(waiting)] + [
+                        latency(problem, trip) + oracle(child)
+                        for child, trip in successors(problem, state) if trip is not None
+                    ]
+                )
+
+            self.assertEqual(graph_search(problem, 1, "ucs").total_latency,
+                             oracle(initial_state(problem, 1)))
 
     def test_wait_jumps_to_next_event(self):
         problem = Problem((Package(2, 3), Package(4, 1)), 2, 0)

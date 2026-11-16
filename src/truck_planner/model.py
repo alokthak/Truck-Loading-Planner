@@ -11,8 +11,8 @@ class Package:
     destination: int
 
     def __post_init__(self):
-        if self.arrival < 0 or self.destination < 1:
-            raise ValueError("Package arrivals must be nonnegative and destinations positive")
+        if type(self.arrival) is not int or type(self.destination) is not int or self.arrival < 0 or self.destination < 1:
+            raise ValueError("Package arrivals must be nonnegative integers and destinations positive integers")
 
 
 @dataclass(frozen=True)

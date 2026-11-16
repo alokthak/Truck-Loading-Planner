@@ -23,7 +23,8 @@ def slot_bound(problem, state):
         return 0
     packages = [problem.packages[p] for p in state.remaining]
     period = 2 * min(package.destination for package in packages)
-    slots = [ready for ready in state.ready for _ in range(problem.capacity)]
+    width = min(problem.capacity, len(packages))
+    slots = [ready for ready in state.ready for _ in range(width)]
     heapify(slots)
     total = 0
     for package in sorted(packages, key=lambda p: p.arrival):
