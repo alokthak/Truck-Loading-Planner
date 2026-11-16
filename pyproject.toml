@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "truck-loading-planner"
+version = "0.1.0"
+description = "State-space search for truck loading and dispatch"
+requires-python = ">=3.9"
+
+[project.scripts]
+truck-planner = "truck_planner.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
